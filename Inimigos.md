@@ -1,0 +1,1 @@
+• Inimigos – descreva como são esses personagens, em que momento do jogo aparecerem, como são derrotados e o que o jogador ganha com isso.
