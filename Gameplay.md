@@ -1,0 +1,1 @@
+• Gameplay – descreve com texto, diagramas ou imagens, como é o seu jogo, ressaltando o que for mais importante.
