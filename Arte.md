@@ -1,0 +1,1 @@
+Tudo de modelagem, possíveis concepts iniciais
