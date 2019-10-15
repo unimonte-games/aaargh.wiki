@@ -22,3 +22,5 @@ Especificações do jogo
 • Número de jogadores
 
 • Recursos de carga e gravação (load e save)
+
+• Sistema de câmera (Como é a câmera do jogo? Como o jogador visualiza o jogo?)
