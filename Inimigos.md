@@ -4,8 +4,6 @@ Em Ilha
 
 -Pessoas infectadas com a Praga
 
--Animais infectados com a Praga
-
 -(Vaca com a Praga)
 
 -Civis bravos (depois de saqueados)
