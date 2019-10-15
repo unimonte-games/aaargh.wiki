@@ -1,26 +1,26 @@
 • Aaargh! (logotipo)
 
-• PC (game systems)
+• PC
 
-• Faixa etária - target de jogadores
+> • Faixa etária - target de jogadores
 
-• Classificação (IARC)
+> • Classificação (IARC)
 
 
-Especificações do jogo
+> Especificações do jogo
 
-• Número de fases
+> • Número de fases
 
-• Níveis de dificuldade
+> • Níveis de dificuldade
 
-• Descrição dos tipos ou modos de jogo
+> • Descrição dos tipos ou modos de jogo
 
-• Sistema de pontuação
+> • Sistema de pontuação
 
-• Sistema de ranking
+> • Sistema de ranking
 
-• Número de jogadores
+> • Número de jogadores
 
-• Recursos de carga e gravação (load e save)
+> • Recursos de carga e gravação (load e save)
 
-• Sistema de câmera (Como é a câmera do jogo? Como o jogador visualiza o jogo?)
+> • Sistema de câmera (Como é a câmera do jogo? Como o jogador visualiza o jogo?)
