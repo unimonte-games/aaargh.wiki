@@ -25,7 +25,7 @@ Iguanas infectadas. Possuem bastante vida, mas são mais lentas. Aparecem na ilh
 
 **Caranguejo (Spider Crab/Japanese Spider Crab) (Caranguejo Aranha)**
 
-_No Barco/no Mar_
+_Inimigos que aparecem no mar_
 
 **Piratas inimigos**
 
