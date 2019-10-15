@@ -1,6 +1,6 @@
-• Título do jogo (logotipo)
+• Aaargh! (logotipo)
 
-• Plataformas (game systems)
+• PC (game systems)
 
 • Faixa etária - target de jogadores
 
