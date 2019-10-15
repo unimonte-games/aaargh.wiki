@@ -13,7 +13,9 @@ Civis que foram infectados pela Praga, que atacam o jogador logo ao ver. Aparece
 
 Primeiro contato do jogador com a Praga. Aparece na ilha muuuito grande.
 
-**Civis bravos (depois de saqueados)**
+**Civis bravos**
+
+Civis que foram saqueados. Atacam o jogador logo ao vê-lo. Aparecem na ilha (x)
 
 **Galinha**
 
@@ -25,11 +27,17 @@ Iguanas infectadas. Possuem bastante vida, mas são mais lentas. Aparecem na ilh
 
 **Caranguejo (Spider Crab/Japanese Spider Crab) (Caranguejo Aranha)**
 
+
+
 _Inimigos que aparecem no mar_
 
 **Piratas inimigos**
 
+Piratas que te atacam no mar. Possuem pouca vida. Aparecem a partir de (x)
+
 **Marinha**
+
+Barcos da marinha que atacam piratas. Possuem bastante vida. Aparecem a partir de (x)
 
 **Barcos da Praga**
 
