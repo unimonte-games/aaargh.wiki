@@ -5,34 +5,34 @@
 
 _Inimigos que aparecem nas ilhas_
 
--Pessoas infectadas com a Praga
+**Pessoas infectadas com a Praga**
 
 Civis que foram infectados pela Praga, que atacam o jogador logo ao ver. Aparecem na ilha (x)
 
--Vaca com a Praga
+**Vaca com a Praga**
 
 Primeiro contato do jogador com a Praga. Aparece na ilha muuuito grande.
 
--Civis bravos (depois de saqueados)
+**Civis bravos (depois de saqueados)**
 
--Galinha
+**Galinha**
 
 Galinhas infectadas que atacam o jogador. Possuem pouca vida, mas são mais rápidas. Aparecem na ilha (x)
 
--Iguanas
+**Iguana**
 
 Iguanas infectadas. Possuem bastante vida, mas são mais lentas. Aparecem na ilha (x)
 
--Caranguejo (Spider Crab/Japanese Spider Crab) (Caranguejo Aranha)
+**Caranguejo (Spider Crab/Japanese Spider Crab) (Caranguejo Aranha)**
 
 _No Barco/no Mar_
 
--Piratas inimigos
+**Piratas inimigos**
 
--Marinha
+**Marinha**
 
--Barcos da Praga
+**Barcos da Praga**
 
--Krakens
+**Krakens**
 
--Algo baseado em mosassauro?
+**Algo baseado em mosassauro?**
