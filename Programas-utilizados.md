@@ -1,0 +1,1 @@
+> Mencionar todos programas utilizados, potencialmente citar os source-free
