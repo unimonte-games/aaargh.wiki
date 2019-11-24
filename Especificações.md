@@ -14,4 +14,4 @@ Aaargh!
 
 > • Número de jogadores
 
-> • Sistema de câmera (Como é a câmera do jogo? Como o jogador visualiza o jogo?)
+> • Terceira pessoa
