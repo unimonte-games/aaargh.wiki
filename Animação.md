@@ -44,6 +44,7 @@ escreveraqui
 
 ![alt-text](https://github.com/unimonte-games/aaargh/blob/master/GitHub%20Wiki/GIFs/Deathpraga.gif)
 
+![alt-text]Vaca
 
 > Cutscenes
 
