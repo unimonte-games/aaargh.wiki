@@ -1,18 +1,17 @@
-> Mencionar todos programas utilizados
-
-Open-source
-
-[MagicaVoxel](http://ephtracy.github.io/)
-
-[VoxEdit (não utilizado)](https://www.voxedit.io/)
-
-[Blender](https://www.blender.org/)
+3DsMax
 
 [Audacity](https://www.audacityteam.org/)
 
+[Blender](https://www.blender.org/)
+
+[GitKraken](https://www.gitkraken.com/)
+
+[MagicaVoxel](http://ephtracy.github.io/)
+
 [Musescore](https://musescore.org/en)
 
-Unity
+[OBS](https://obsproject.com/)
 
-3DsMax
+[Piskel](https://www.piskelapp.com/)
 
+[Unity](https://unity.com/pt)
