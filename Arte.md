@@ -45,3 +45,8 @@ O cozinheiro, originalmente conhecido como tritão, foi gerado da ideia de como 
 
 > Modelos prontos - Ilhas
 
+> Modelos prontos - Não Utilizados
+
+![alt-text](https://github.com/unimonte-games/aaargh/blob/master/GitHub%20Wiki/Alquimista.png)
+
+![alt-text]feiticeiro
