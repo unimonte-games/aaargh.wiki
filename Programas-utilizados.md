@@ -1,4 +1,4 @@
-> Mencionar todos programas utilizados, potencialmente citar os open-source
+> Mencionar todos programas utilizados
 
 Open-source
 
@@ -11,3 +11,8 @@ Open-source
 [Audacity](https://www.audacityteam.org/)
 
 [Musescore](https://musescore.org/en)
+
+Unity
+
+3DsMax
+
