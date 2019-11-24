@@ -10,3 +10,6 @@ http://embedyoutube.org/
 
 [![Aaargh! Cutscene 2](http://img.youtube.com/vi/Ko19JN4Ij-Y/0.jpg)](http://www.youtube.com/watch?v=Ko19JN4Ij-Y "Aaargh! Cutscene 2")
 
+[![Aaargh! Cutscene 3](http://img.youtube.com/vi/rp77D6MwX-c/0.jpg)](http://www.youtube.com/watch?v=rp77D6MwX-c "Aaargh! Cutscene 3")
+
+[![Aaargh! Cutscene 4](http://img.youtube.com/vi/SUu0u3ijanA/0.jpg)](http://www.youtube.com/watch?v=SUu0u3ijanA "Aaargh! Cutscene 4")
