@@ -6,7 +6,7 @@
 
 > • Definição dos efeitos sonoros de jogo (nas fases)
 
-
+Incluir PDF das partituras como link
 
 https://www.asoundeffect.com/game-audio-design-document/
 
