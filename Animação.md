@@ -1,6 +1,6 @@
 > Animações
 
-escreveraqui
+Para as animações teve um foco mais fofo e simples, principalmente as habilidades, de maneira que ficasse exclusivo para a personagem, como se suas personalidades se mostrassem pelas animações. As animações de morte tem insipiração direta dos jogos "Lego".
 
 > Personagens principais
 
@@ -37,6 +37,8 @@ escreveraqui
 ![alt-text](https://github.com/unimonte-games/aaargh/blob/master/GitHub%20Wiki/GIFs/Deathconjurador.gif)
 
 > Inimigos
+
+A praga é como se fosse uma espécie de fantasma; suas animações refletem isso.
 
 ![alt-text](https://github.com/unimonte-games/aaargh/blob/master/GitHub%20Wiki/GIFs/Walkingpraga.gif)
 
