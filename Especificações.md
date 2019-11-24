@@ -6,7 +6,6 @@ Aaargh!
 
 > • Classificação (IARC)
 
-
 > Especificações do jogo
 
 > • Número de fases
