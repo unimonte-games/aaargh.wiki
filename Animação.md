@@ -1,12 +1,8 @@
 > Mencionar as animações, mesmo não sendo utilizadas
 
-http://embedyoutube.org/
 
 > Animações
 
-https://www.youtube.com/watch?v=39UgWszX3Tg
-
-transformar em gif https://cloudconvert.com/formats
 
 > Cutscenes
 
