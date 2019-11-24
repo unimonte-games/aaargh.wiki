@@ -2,12 +2,12 @@
 
 Open-source
 
-MagicaVoxel http://ephtracy.github.io/
+[MagicaVoxel](http://ephtracy.github.io/)
 
-VoxEdit (não utilizado) https://www.voxedit.io/
+[VoxEdit (não utilizado)](https://www.voxedit.io/)
 
-Blender https://www.blender.org/
+[Blender](https://www.blender.org/)
 
-Audacity https://www.audacityteam.org/
+[Audacity](https://www.audacityteam.org/)
 
-Musescore https://musescore.org/en
+[Musescore](https://musescore.org/en)
