@@ -4,6 +4,10 @@ http://embedyoutube.org/
 
 > Animações
 
+https://www.youtube.com/watch?v=39UgWszX3Tg
+
+transformar em gif
+
 > Cutscenes
 
 [![Aaargh! Cutscene 1](http://img.youtube.com/vi/ibPkhZxsHw8/0.jpg)](http://www.youtube.com/watch?v=ibPkhZxsHw8 "Aaargh! Cutscene 1")
