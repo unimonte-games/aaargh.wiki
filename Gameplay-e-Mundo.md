@@ -1,4 +1,4 @@
-> • Gameplay – descreve com texto, diagramas ou imagens, como é o seu jogo, ressaltando o que for mais importante.
+> • Gameplay – descreve com texto, diagramas ou imagens, como é o seu jogo, ressaltando o que for mais importante, controles
 
 > • Mecânicas do gameplay – descreva como o jogador interage para criar ou auxiliar o gameplay.
 
