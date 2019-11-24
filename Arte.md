@@ -29,11 +29,11 @@ A boba da corte, parcialmente inspirada pela personagem Harlequina, e bobos da c
 
 ![alt-text](https://github.com/unimonte-games/aaargh/blob/master/GitHub%20Wiki/Boba%20da%20Corte.png)
 
-O cozinheiro, originalmente conhecido como tritão, foi gerado da ideia de como muitos barcos haviam sereias na sua frente, porém como tripulante, tendo até cabelo vermelho como referência- e para dar um tom de misticismo. Por ser o cozinheiro, sua roupa também reflete isso, por mais que seja um dólmã atual.
+O conjurador, inicialmente conhecido como invocador, é o tripulante mais novo, e o de aparência mais padrão, com cores neutras e cabelo longo.
 
 ![alt-text](https://github.com/unimonte-games/aaargh/blob/master/GitHub%20Wiki/Conjurador.png)
 
-O conjurador, inicialmente conhecido como invocador, é o tripulante mais novo, e o de aparência mais padrão, com cores neutras e cabelo longo.
+O cozinheiro, originalmente conhecido como tritão, foi gerado da ideia de como muitos barcos haviam sereias na sua frente, porém como tripulante, tendo até cabelo vermelho como referência- e para dar um tom de misticismo. Por ser o cozinheiro, sua roupa também reflete isso, por mais que seja um dólmã atual.
 
 ![alt-text](https://github.com/unimonte-games/aaargh/blob/master/GitHub%20Wiki/Cozinheiro.png)
 
