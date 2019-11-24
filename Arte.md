@@ -35,5 +35,13 @@ O conjurador, inicialmente conhecido como invocador, é o tripulante mais novo, 
 
 O cozinheiro, originalmente conhecido como tritão, foi gerado da ideia de como muitos barcos haviam sereias na sua frente, porém como tripulante, tendo até cabelo vermelho como referência- e para dar um tom de misticismo. Por ser o cozinheiro, sua roupa também reflete isso, por mais que seja um dólmã atual.
 
-
 ![alt-text](https://github.com/unimonte-games/aaargh/blob/master/GitHub%20Wiki/Conjurador.png)
+
+> Modelos prontos - Inimigos
+
+![alt-text](https://github.com/unimonte-games/aaargh/blob/master/GitHub%20Wiki/Inimigo%20Praga.png)
+
+![alt-text]Vaca
+
+> Modelos prontos - Ilhas
+
