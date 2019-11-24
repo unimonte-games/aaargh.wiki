@@ -1,8 +1,8 @@
-**• Resumo da história**
+**Resumo da história**
 
  Aaargh! é um jogo de ação e aventura multiplayer em terceira pessoa que traz uma tripulação pirata que perdeu sua capitã. Em busca de respostas, passando pelas ilhas daquele continente, desde a ilha muuuito grande até a ilha dos mortos, eles acreditam que exista um portal que leva até o mundo dos mortos, onde supostamente sua capitã está.
 
-**• Personagem** controle do personagem no jogo.
+**Personagem** controle do personagem no jogo.
 
 - Ex-marinheiro: sua primeira habilidade ele empurra o inimigo mais próximo dele, sua segunda habilidade ele bate palma e mata todos os inimigos ao seu redor
 
