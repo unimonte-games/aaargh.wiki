@@ -21,3 +21,9 @@ Músicas dentro do jogo
 [![Aaargh! Cutscene](http://img.youtube.com/vi/FIHM9jqZ-PA/0.jpg)](http://www.youtube.com/watch?v=FIHM9jqZ-PA "Aaargh! Cutscene")
 
 [![Aaargh! Game Over](http://img.youtube.com/vi/32eRRaENPAg/0.jpg)](http://www.youtube.com/watch?v=32eRRaENPAg "Aaargh! Game Over")
+
+SFX
+
+[![(SFX) No barco](http://img.youtube.com/vi/cbHOD9b5cOA/0.jpg)](http://www.youtube.com/watch?v=cbHOD9b5cOA "(SFX) No barco")
+
+[![(SFX) Todos os efeitos](http://img.youtube.com/vi/jrrSaLP8XlY/0.jpg)](http://www.youtube.com/watch?v=jrrSaLP8XlY "(SFX) Todos os efeitos")
