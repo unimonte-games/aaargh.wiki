@@ -1,4 +1,4 @@
-• Aaargh! (logotipo)
+Aaargh!
 
 • PC
 
@@ -11,16 +11,8 @@
 
 > • Número de fases
 
-> • Níveis de dificuldade
-
 > • Descrição dos tipos ou modos de jogo
 
-> • Sistema de pontuação
-
-> • Sistema de ranking
-
 > • Número de jogadores
-
-> • Recursos de carga e gravação (load e save)
 
 > • Sistema de câmera (Como é a câmera do jogo? Como o jogador visualiza o jogo?)
