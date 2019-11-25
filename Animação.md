@@ -46,7 +46,7 @@ A praga é como se fosse uma espécie de fantasma; suas animações refletem iss
 
 ![alt-text](https://github.com/unimonte-games/aaargh/blob/master/GitHub%20Wiki/GIFs/Deathpraga.gif)
 
-![alt-text]Vaca
+![alt-text](https://github.com/unimonte-games/aaargh/blob/master/GitHub%20Wiki/GIFs/Vaca.gif)
 
 > Cutscenes
 
