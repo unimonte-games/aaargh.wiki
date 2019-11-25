@@ -54,7 +54,9 @@ O cozinheiro, originalmente conhecido como tritão, foi gerado da ideia de como 
 > Modelos prontos - Não Utilizados
 
 Com sua mascara com cores diferentes, representa seus dois lados, suas cores mais neutras o ajuda a se disfarçar caso precise
+
 ![alt-text](https://github.com/unimonte-games/aaargh/blob/master/GitHub%20Wiki/Alquimista.png)
 
 O feiticeiro tem por suas cores representar as sombras e seu sombreiro o consegue esconder muito do seu rosto, suas jóias nos pés o trazem para uma “riqueza” ou interesses
+
 ![alt-text](https://github.com/unimonte-games/aaargh/blob/master/GitHub%20Wiki/Feiticeiro.png)
