@@ -1,19 +1,19 @@
-> Augusto
+### Augusto
 
 Concept art em geral, modelagem de personagens, modelagem de ilhas, montagem de ilhas, animações in-game, animações das cutscenes, VFX
 
-> Guilherme
+### Guilherme
 
 Programação, modelagem de personagem, concept art das ilhas
 
-> Isabella
+### Isabella
 
 SFX, composição da trilha sonora, programação multiplayer, documentação
 
-> Náthali
+### Náthali
 
 Modelagem de personagens, modelagem de ilhas, montagem de ilhas, design de HUD, level designer
 
-> Renan
+### Renan
 
 Design de HUD, criação de habilidades de personagens
