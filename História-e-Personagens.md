@@ -11,3 +11,7 @@
 - Boba da Corte: sua primeira habilidade troca de arma para uma escopeta, sua segunda habilidade joga uma caixa onde atrai os inimigos para ela e depois de alguns segundos explode.
 
 - Conjurador: sua primeira habilidade invoca um escudo protegendo seus companheiros, sua segunda habilidade chama um golem amigo que sai correndo batendo nos inimigos e depois explodindo.
+
+- Alquimista foi desenvolvido para ter um tom serio, mas suas atitudes seriam mais cômicas, como é um cara bem isolado ele não mostra seu rosto para nenhum marujo que o visitou, alguns dizem que o rosto dele é essa mascara mesmo.
+
+- O feiticeiro tem um tom mais sombrio, como uma sombra, algo indefinido e que pudesse aterrorizar, como um feiticeiro ele se uni a sombras para ser intocável podendo assim viver eternamente, driblando a morte de varias formas sem deixar seu manto serio.
