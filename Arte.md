@@ -41,7 +41,7 @@ O cozinheiro, originalmente conhecido como tritão, foi gerado da ideia de como 
 
 ![alt-text](https://github.com/unimonte-games/aaargh/blob/master/GitHub%20Wiki/Inimigo%20Praga.png)
 
-![alt-text]Vaca
+![alt-text](https://github.com/unimonte-games/aaargh/blob/master/GitHub%20Wiki/Vaca.jpg)
 
 > Modelos prontos - Ilhas
 
