@@ -1,8 +1,8 @@
-> Animações
+## Animações
 
 Para as animações teve um foco mais fofo e simples, principalmente as habilidades que são exclusivas para cada como se suas personalidades se mostrassem pelas animações. As animações de morte tem insipiração direta dos jogos "Lego".
 
-> Personagens principais
+### Personagens principais
 
 ![alt-text](https://github.com/unimonte-games/aaargh/blob/master/GitHub%20Wiki/GIFs/4%20Andando.gif)
 
@@ -36,7 +36,7 @@ Para as animações teve um foco mais fofo e simples, principalmente as habilida
 
 ![alt-text](https://github.com/unimonte-games/aaargh/blob/master/GitHub%20Wiki/GIFs/Deathconjurador.gif)
 
-> Inimigos
+### Inimigos
 
 A praga é como se fosse uma espécie de fantasma; suas animações refletem isso. A vaca, por estar infectada pela praga, flutua.
 
@@ -48,7 +48,7 @@ A praga é como se fosse uma espécie de fantasma; suas animações refletem iss
 
 ![alt-text](https://github.com/unimonte-games/aaargh/blob/master/GitHub%20Wiki/GIFs/Vaca.gif)
 
-> Cutscenes
+### Cutscenes
 
 A primeira é sobre o contexto principal do jogo, o sumiço da capitã. Já as seguintes explicam momentos e por onde eles tinham que ir. A cena do mercadão mostra a “invasão” ou destruição do lugar mais movimentado dos mares. A cena do pergaminho mostra o local onde eles tem que ir para encontrar o capitão. A última cena mostra onde ela está, e os tripulantes dentro do Mundo dos Mortos para buscá-la.
 
