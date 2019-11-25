@@ -1,4 +1,4 @@
-> **Concept art**
+## **Concept art**
 
 Inicialmente o estilo de arte que seria feito para o jogo era mais voltado para Cartoon Low Poly. Porém, depois de algumas reuniões foi decidido Voxel, por praticidade e curiosidade. No início não se sabia como criar concepts para esse estilo- até que foi decidico fazer que nem o jogo “Stonehearth” fez: utilizar os modelos cartoons de concept e a partir deles fazer os modelos em voxel. 
 Para poder realizar os personagens foram pesquisadas referências históricas de piratas e o que cada pessoa desempenhava no barco, com um tom fantasioso.
@@ -17,7 +17,7 @@ Para poder realizar os personagens foram pesquisadas referências históricas de
 
 ![alt-text](https://github.com/unimonte-games/aaargh/blob/master/GitHub%20Wiki/IMG-20191123-WA0009.jpg)
 
-> Modelos prontos - Personagens
+##  Modelos prontos - Personagens
 
 Os personagens foram todos baseados dentro desse contexto.
 
@@ -37,13 +37,13 @@ O cozinheiro, originalmente conhecido como tritão, foi gerado da ideia de como 
 
 ![alt-text](https://github.com/unimonte-games/aaargh/blob/master/GitHub%20Wiki/Cozinheiro.png)
 
-> Modelos prontos - Inimigos
+## Modelos prontos - Inimigos
 
 ![alt-text](https://github.com/unimonte-games/aaargh/blob/master/GitHub%20Wiki/Inimigo%20Praga.png)
 
 ![alt-text](https://github.com/unimonte-games/aaargh/blob/master/GitHub%20Wiki/Vaca.jpg)
 
-> Modelos prontos - Ilhas
+##  Modelos prontos - Ilhas
 
 A ilha do feiticeiro traz tons mais escuros para enfatizar o tema serio e tenebroso dela, com sua casa bem isolada e dentro de uma arvore que traz muita sombras para o ajudar a se esconder
 
@@ -57,7 +57,7 @@ A ilha Muuito grande com suas cores busca representar morte, uma coisa mais mór
 
 ![alt-text](https://github.com/unimonte-games/aaargh/blob/master/GitHub%20Wiki/Ilha-muuito-grande.png)
 
-> Modelos prontos - Não Utilizados
+## Modelos prontos - Não Utilizados
 
 Com sua mascara com cores diferentes, representa seus dois lados, suas cores mais neutras o ajuda a se disfarçar caso precise
 
