@@ -45,9 +45,15 @@ O cozinheiro, originalmente conhecido como tritão, foi gerado da ideia de como 
 
 > Modelos prontos - Ilhas
 
+A ilha do feiticeiro traz tons mais escuros para enfatizar o tema serio e tenebroso dela, com sua casa bem isolada e dentro de uma arvore que traz muita sombras para o ajudar a se esconder
+
 ![alt-text](https://github.com/unimonte-games/aaargh/blob/master/GitHub%20Wiki/Feiticeiro%20ilha.png)
 
+Já o mercadão como se trata de uma ilha muito movimentada e povoada buscamos deixar o com a cara de São Paulo, cheia de casas e comércios tendo poucos espaços vazios
+
 ![alt-text](https://github.com/unimonte-games/aaargh/blob/master/GitHub%20Wiki/Mercadao.png)
+
+A ilha Muuito grande com suas cores busca representar morte, uma coisa mais mórbida, por se tratar da origem da doença não haveria verde e sim coisas bem infectadas 
 
 ![alt-text](https://github.com/unimonte-games/aaargh/blob/master/GitHub%20Wiki/Ilha-muuito-grande.png)
 
