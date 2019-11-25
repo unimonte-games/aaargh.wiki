@@ -1,4 +1,4 @@
-**Efeitos Sonoros**
+### **Efeitos Sonoros**
 
 Todos os efeitos sonoros do jogo foram pegos do [Freesound](https://freesound.org/), e todos entravam na categoria Creative Commons 0, com exceção de 1, usado para ambiência do barco. Havia em mente que os sons poderiam soar mais reais, com uma junção dos elementos fantasiosos das habilidades dos personagens. Os efeitos sonoros foram todos editados no Audacity.
 
@@ -14,7 +14,7 @@ Aqui se encontram os efeitos sonoros, compilados em um vídeo, enquanto a ambiê
 
 [![(SFX) No barco](http://img.youtube.com/vi/cbHOD9b5cOA/0.jpg)](http://www.youtube.com/watch?v=cbHOD9b5cOA "(SFX) No barco")
 
-**Músicas**
+### **Músicas**
 
 As músicas foram compostas exclusivamente para o jogo, no Musescore. Os instrumentos utilizados são do próprio programa. O tema pirata influencia principalmente pela escolha de acordeão, presente em todas as faixas.
 
