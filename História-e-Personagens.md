@@ -1,8 +1,8 @@
-**Resumo da história**
+## **Resumo da história**
 
  Aaargh! é um jogo de ação e aventura multiplayer em terceira pessoa que traz uma tripulação pirata que perdeu sua capitã. Em busca de respostas, passando pelas ilhas daquele continente, desde a ilha muuuito grande até a ilha dos mortos, eles acreditam que exista um portal que leva até o mundo dos mortos, onde supostamente sua capitã está.
 
-**Personagem**
+## **Personagem**
 
 - Ex-marinheiro: sua primeira habilidade empurra o inimigo mais próximo dele, sua segunda habilidade ele bate palma e mata todos os inimigos ao seu redor.
 
@@ -12,6 +12,6 @@
 
 - Conjurador: sua primeira habilidade invoca um escudo protegendo seus companheiros, sua segunda habilidade chama um golem amigo que sai correndo batendo nos inimigos e depois explodindo.
 
-- Alquimista foi desenvolvido para ter um tom serio, mas suas atitudes seriam mais cômicas, como é um cara bem isolado ele não mostra seu rosto para nenhum marujo que o visitou, alguns dizem que o rosto dele é essa mascara mesmo.
+- Alquimista: tem um tom sério, mas suas atitudes são cômicas. Como vive isolado ele não mostra seu rosto para nenhum marujo que o visitou. Alguns dizem que o rosto dele é sua própria máscara.
 
-- O Feiticeiro tem um tom mais sombrio, como uma sombra, algo indefinido e que pudesse aterrorizar, como um feiticeiro ele se uni a sombras para ser intocável podendo assim viver eternamente, driblando a morte de varias formas sem deixar seu manto serio.
+- Feiticeiro:  tem um tom mais sombrio, como uma sombra ou algo indefinido e que pudesse aterrorizar. Como um feiticeiro ele se une as sombras para ser intocável podendo assim viver eternamente, driblando a morte de várias maneira.
