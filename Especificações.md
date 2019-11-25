@@ -2,16 +2,14 @@ Aaargh!
 
 • PC
 
-> • Faixa etária - target de jogadores
+• Faixa etária - 10+
 
-> • Classificação (IARC)
+• Classificação (IARC) - 10 anos
 
-> Especificações do jogo
+• 3 níveis, divididos em ilhas
 
-> • Número de fases
+• Aventura online de exploração de ilhas
 
-> • Descrição dos tipos ou modos de jogo
+• Máximo 4 jogadores
 
-> • Número de jogadores
-
-> • Terceira pessoa
+• Câmera em terceira pessoa
