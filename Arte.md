@@ -45,6 +45,12 @@ O cozinheiro, originalmente conhecido como tritão, foi gerado da ideia de como 
 
 > Modelos prontos - Ilhas
 
+![alt-text](https://github.com/unimonte-games/aaargh/blob/master/GitHub%20Wiki/Feiticeiro%20ilha.png)
+
+![alt-text](https://github.com/unimonte-games/aaargh/blob/master/GitHub%20Wiki/Mercadao.png)
+
+![alt-text](https://github.com/unimonte-games/aaargh/blob/master/GitHub%20Wiki/Ilha-muuito-grande.png)
+
 > Modelos prontos - Não Utilizados
 
 ![alt-text](https://github.com/unimonte-games/aaargh/blob/master/GitHub%20Wiki/Alquimista.png)
