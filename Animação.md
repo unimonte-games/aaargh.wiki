@@ -1,6 +1,6 @@
 > Animações
 
-Para as animações teve um foco mais fofo e simples, principalmente as habilidades, de maneira que ficasse exclusivo para a personagem, como se suas personalidades se mostrassem pelas animações. As animações de morte tem insipiração direta dos jogos "Lego".
+Para as animações teve um foco mais fofo e simples, principalmente as habilidades que são exclusivas para cada como se suas personalidades se mostrassem pelas animações. As animações de morte tem insipiração direta dos jogos "Lego".
 
 > Personagens principais
 
@@ -38,7 +38,7 @@ Para as animações teve um foco mais fofo e simples, principalmente as habilida
 
 > Inimigos
 
-A praga é como se fosse uma espécie de fantasma; suas animações refletem isso.
+A praga é como se fosse uma espécie de fantasma; suas animações refletem isso. A vaca, por estar infectada pela praga, flutua.
 
 ![alt-text](https://github.com/unimonte-games/aaargh/blob/master/GitHub%20Wiki/GIFs/Walkingpraga.gif)
 
@@ -50,7 +50,7 @@ A praga é como se fosse uma espécie de fantasma; suas animações refletem iss
 
 > Cutscenes
 
-escreveraqui
+A primeira é sobre o contexto principal do jogo, o sumiço da capitã. Já as seguintes explicam momentos e por onde eles tinham que ir. A cena do mercadão mostra a “invasão” ou destruição do lugar mais movimentado dos mares. A cena do pergaminho mostra o local onde eles tem que ir para encontrar o capitão. A última cena mostra onde ela está, e os tripulantes dentro do Mundo dos Mortos para buscá-la.
 
 [![Aaargh! Cutscene 1](http://img.youtube.com/vi/ibPkhZxsHw8/0.jpg)](http://www.youtube.com/watch?v=ibPkhZxsHw8 "Aaargh! Cutscene 1")
 
